@@ -1,7 +1,6 @@
 function Portfolio() {
   return (
     <div className="portfolio fade-in">
-      {/* HERO */}
       <header className="hero hero-row">
         <div className="hero-text">
           <h1>Nutam Karthik</h1>
@@ -35,7 +34,6 @@ function Portfolio() {
         </p>
       </section>
 
-      {/* EDUCATION */}
       <section className="section">
         <h3>Education</h3>
 
@@ -61,7 +59,6 @@ function Portfolio() {
         </div>
       </section>
 
-      {/* SKILLS */}
       <section className="section">
         <h3>Skills</h3>
         <div className="card-grid">
@@ -76,7 +73,6 @@ function Portfolio() {
         </div>
       </section>
 
-      {/* PROJECTS */}
       <section className="section">
         <h3>Projects</h3>
         <div className="project-grid">
@@ -112,7 +108,6 @@ function Portfolio() {
         </div>
       </section>
 
-      {/* INTERNSHIP */}
       <section className="section">
         <h3>Internship Experience</h3>
         <div className="project-card">
@@ -124,7 +119,6 @@ function Portfolio() {
         </div>
       </section>
 
-      {/* CERTIFICATIONS */}
       <section className="section">
         <h3>Certifications & Achievements</h3>
         <div className="project-card">
