@@ -9,20 +9,19 @@ function Portfolio() {
         </div>
 
         <div className="hero-profile">
-          <img
-            src="/profile.jpg"
+            <img
+            src="profile.jpg"
             alt="Nutam Karthik"
             className="profile-pic-small"
-          />
-
-          <a
-            href="/NutamKarthik_Resume.pdf"
+            />
+            <a
+            href="Nutam_Karthik_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="resume-btn-small"
-          >
+            >
             ⬇ Resume
-          </a>
+            </a>
         </div>
       </header>
       <section className="section">
@@ -134,7 +133,6 @@ function Portfolio() {
         </div>
       </section>
 
-      {/* FOOTER */}
       <footer className="footer">
         <p>
           Email: <a href="mailto:karthiknutam06@gmail.com">karthiknutam06@gmail.com</a>
