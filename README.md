@@ -32,7 +32,7 @@ https://karthiknutam06.github.io/react-portfolio/
 
 # 📂 Project Structure
 
-portfolio/
+***portfolio/
 ├── public/
 │ ├── profile.jpg
 │ └── Nutam_Karthik_Resume.pdf
@@ -44,7 +44,7 @@ portfolio/
 │ └── app.css
 ├── package.json
 ├── vite.config.js
-└── README.md
+└── README.md****
 
 # 📄 Resume
 
